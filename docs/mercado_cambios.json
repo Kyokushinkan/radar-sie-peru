@@ -21028,5 +21028,2340 @@
         "numero_item": 1
       }
     ]
+  },
+  {
+    "fecha_utc": "2026-12-05T01:54:03.113619+00:00",
+    "fuente": "ADJUDICACIONES_SIE2026_0.xlsx",
+    "nuevos": 211,
+    "actualizados": 144,
+    "historicos_ausentes_conservados": 44,
+    "cambios": [
+      {
+        "codigo_convocatoria": "1192040",
+        "numero_item": 8,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1194123",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1198301",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1221914",
+        "numero_item": 3,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 3,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 4,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 5,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 6,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 7,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 8,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 9,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 10,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 12,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 13,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 14,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 15,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 16,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 17,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 18,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 19,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 20,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 22,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 23,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 24,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 25,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 27,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 28,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 29,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 30,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 31,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 32,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 34,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 35,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1222834",
+        "numero_item": 36,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1235833",
+        "numero_item": 5,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1235833",
+        "numero_item": 9,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1238154",
+        "numero_item": 1,
+        "diferencias": {
+          "monto_adjudicado_centimos": {
+            "antes": 25,
+            "despues": 9353500
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1238403",
+        "numero_item": 1,
+        "diferencias": {
+          "proveedor_nombre_original": {
+            "antes": "CASTILLO HONORIO CARLOS DIVANY",
+            "despues": "INVERSIONES MARYSA S.A.C."
+          },
+          "fecha_buenapro": {
+            "antes": "2026-11-11",
+            "despues": "2026-11-27"
+          },
+          "monto_adjudicado_centimos": {
+            "antes": 14651887,
+            "despues": 14785701
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1238403",
+        "numero_item": 2,
+        "diferencias": {
+          "fecha_buenapro": {
+            "antes": "2026-10-02",
+            "despues": "2026-11-27"
+          },
+          "estado_item": {
+            "antes": "Contratado",
+            "despues": "Adjudicado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1240846",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1242536",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1242679",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1242766",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1245063",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1245286",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1245714",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1245836",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1247618",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1248799",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1249069",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1249595",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1250537",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1252512",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1252512",
+        "numero_item": 3,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1252848",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1253143",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1253552",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1253579",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1253580",
+        "numero_item": 2,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1253580",
+        "numero_item": 13,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1254131",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1254234",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1254708",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1255423",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1255507",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1255754",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256034",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256402",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256553",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256729",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256729",
+        "numero_item": 5,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256729",
+        "numero_item": 6,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256765",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256886",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256906",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1256996",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1257177",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1257274",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1257478",
+        "numero_item": 1,
+        "diferencias": {
+          "proveedor_nombre_original": {
+            "antes": "M & E SOLUCIONES GENERALES S.A.C.S.",
+            "despues": "PROMAINGSA S.A.C."
+          },
+          "fecha_buenapro": {
+            "antes": "2026-10-22",
+            "despues": "2026-11-25"
+          },
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Adjudicado"
+          },
+          "monto_adjudicado_centimos": {
+            "antes": 27172200,
+            "despues": 28842000
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1257533",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1257737",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1257839",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1257961",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1257963",
+        "numero_item": 7,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1258140",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1258503",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1258635",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1258659",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1258742",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1258774",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259124",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259240",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259417",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259495",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259522",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259573",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259646",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259826",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259866",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1259875",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260157",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260158",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260215",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260218",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260602",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260618",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260675",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260932",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260946",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          },
+          "monto_adjudicado_centimos": {
+            "antes": 0,
+            "despues": 27900000
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1260997",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261255",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261299",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261325",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261403",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261412",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261427",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261469",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261484",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261492",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261499",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261505",
+        "numero_item": 1,
+        "diferencias": {
+          "monto_adjudicado_centimos": {
+            "antes": 1,
+            "despues": 15000000
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261523",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261590",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261611",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261656",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261758",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261785",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261830",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261843",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261870",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261910",
+        "numero_item": 10,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261938",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1261980",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1262065",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1262086",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1262117",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1262182",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1262398",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1262457",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1262481",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1262581",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1262661",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Adjudicado",
+            "despues": "Consentido"
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1263000",
+        "numero_item": 1,
+        "diferencias": {
+          "proveedor_nombre_original": {
+            "antes": "COMERCIAL DELBUENO E.I.R.L.",
+            "despues": "ZH REPRESENTACIONES E.I.R.L."
+          },
+          "fecha_buenapro": {
+            "antes": "2026-11-04",
+            "despues": "2026-11-30"
+          },
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Adjudicado"
+          },
+          "monto_adjudicado_centimos": {
+            "antes": 5980000,
+            "despues": 6999900
+          }
+        }
+      },
+      {
+        "codigo_convocatoria": "1264152",
+        "numero_item": 1,
+        "diferencias": {
+          "estado_item": {
+            "antes": "Consentido",
+            "despues": "Contratado"
+          }
+        }
+      }
+    ],
+    "claves_nuevas": [
+      {
+        "codigo_convocatoria": "1244996",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1251280",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1256911",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1257635",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1258454",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1260275",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1260379",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1261366",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1261905",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1261905",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1262066",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262520",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262690",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262690",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1262690",
+        "numero_item": 3
+      },
+      {
+        "codigo_convocatoria": "1262786",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262837",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262858",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262859",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262889",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262924",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262942",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262950",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1262950",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1262999",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263028",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263029",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263047",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263069",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263105",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263132",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263141",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263187",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263195",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263196",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263197",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263204",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263208",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263231",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263232",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263232",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1263240",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263249",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263264",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263308",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263321",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263332",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263334",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263337",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263338",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263338",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1263338",
+        "numero_item": 3
+      },
+      {
+        "codigo_convocatoria": "1263338",
+        "numero_item": 4
+      },
+      {
+        "codigo_convocatoria": "1263338",
+        "numero_item": 5
+      },
+      {
+        "codigo_convocatoria": "1263366",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263388",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263394",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263410",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263410",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1263410",
+        "numero_item": 3
+      },
+      {
+        "codigo_convocatoria": "1263410",
+        "numero_item": 4
+      },
+      {
+        "codigo_convocatoria": "1263424",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263531",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263585",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263597",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263639",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263673",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263732",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1263738",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263775",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263805",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263810",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263813",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263821",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263829",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263829",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1263838",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263838",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1263857",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263860",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263869",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263887",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263888",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263890",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263902",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263915",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263923",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263939",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1263979",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264000",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264001",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264008",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264028",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264093",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264099",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264103",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264139",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264150",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264150",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1264162",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264178",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264193",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264232",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264244",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264248",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264260",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264275",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264277",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264278",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264297",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264314",
+        "numero_item": 3
+      },
+      {
+        "codigo_convocatoria": "1264318",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264325",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264336",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264344",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264402",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264452",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264487",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264487",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1264558",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264583",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264593",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264601",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264643",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264646",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264739",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264740",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264775",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264784",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264789",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264800",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264845",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264854",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264854",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1264859",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264887",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264894",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264901",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264905",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264924",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264983",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264995",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1264998",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265097",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265099",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265131",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265242",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265279",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265282",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265395",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265445",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265537",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265578",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265628",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265659",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265660",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265663",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265693",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265693",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1265706",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265712",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265757",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265769",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265818",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265873",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265893",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265895",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265913",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1265943",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266006",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266075",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266081",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266083",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266113",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266122",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266141",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266150",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266176",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266203",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266207",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266286",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266357",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266396",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266408",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266409",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266456",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266495",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266517",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266558",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266621",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266679",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266679",
+        "numero_item": 2
+      },
+      {
+        "codigo_convocatoria": "1266738",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266753",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266825",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266874",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1266972",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267138",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267151",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267167",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267184",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267189",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267240",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267270",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267300",
+        "numero_item": 3
+      },
+      {
+        "codigo_convocatoria": "1267397",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267456",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267592",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267611",
+        "numero_item": 1
+      },
+      {
+        "codigo_convocatoria": "1267743",
+        "numero_item": 3
+      },
+      {
+        "codigo_convocatoria": "1269467",
+        "numero_item": 1
+      }
+    ]
   }
 ]
